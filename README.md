@@ -77,7 +77,7 @@ Once opened, on the left hand side select "Adjust desktop color settings". On th
 - Contrast: +70%
 - Gamma: +1.00
 
-#### Grenn Channel
+#### Green Channel
 - Brightness: +50%
 - Contrast: +50%
 - Gamma: +0.89
